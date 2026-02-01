@@ -1,0 +1,45 @@
+{
+  "participant": {
+    "name": "Percy Garcia",
+    "age": 31,
+    "case_type": "Domestic Battery - Plea Agreement",
+    "conditions": [
+      "DV Classes (required)",
+      "Parenting Course (required)",
+      "Employment maintenance",
+      "Substance restrictions"
+    ]
+  },
+  "prior_visits": [
+    {
+      "visit_number": 1,
+      "visit_type": "Office",
+      "date_relative": "~6 months ago",
+      "summary": "Initial intake visit following plea agreement for domestic battery. Participant cooperative and engaged. Reviewed probation conditions including DV classes, employment maintenance, substance restrictions, and parenting course.\n\nEmployment: Full-time construction, stable.\nResidence: Stable.\nDV Classes: Not yet started; enrollment discussed.\nParenting Course: Not initiated.\nSubstance Use: Denied drugs; occasional alcohol use prior to sentencing.\nLaw Enforcement Contact: None reported.\n\nPlan: Enroll in DV classes, maintain employment, next visit in 30 days."
+    },
+    {
+      "visit_number": 2,
+      "visit_type": "Office",
+      "date_relative": "~5 months ago",
+      "summary": "Participant reports continued employment and adjustment to probation. DV classes initiated and attended regularly.\n\nEmployment: Stable.\nResidence: Stable.\nDV Classes: Enrolled and attending.\nParenting Course: Not enrolled.\nSubstance Use: Admitted to minor alcohol use on one occasion.\nLaw Enforcement Contact: None reported.\n\nPlan: Continue DV classes, enroll in parenting course, abstain from alcohol."
+    },
+    {
+      "visit_number": 3,
+      "visit_type": "Field (Worksite)",
+      "date_relative": "~4 months ago",
+      "summary": "Participant contacted at construction jobsite. Appeared appropriately engaged in work duties.\n\nEmployment: Verified on site.\nResidence: No changes reported.\nDV Classes: Attending regularly.\nParenting Course: Still not initiated.\nSubstance Use: Admitted to alcohol use once since prior visit.\nLaw Enforcement Contact: None reported.\n\nPlan: Maintain employment, continue DV classes, enroll in parenting course."
+    },
+    {
+      "visit_number": 4,
+      "visit_type": "Office",
+      "date_relative": "~3 months ago",
+      "summary": "Participant reports stability and ongoing compliance aside from pending parenting course.\n\nEmployment: Stable.\nResidence: Stable.\nDV Classes: Ongoing with positive engagement.\nParenting Course: Not started.\nSubstance Use: Denied since last visit.\nLaw Enforcement Contact: None reported.\n\nPlan: Identify and enroll in parenting course, continue compliance."
+    },
+    {
+      "visit_number": 5,
+      "visit_type": "Office",
+      "date_relative": "~1 month ago",
+      "summary": "Participant remains largely compliant. Parenting course enrollment still outstanding.\n\nEmployment: Stable.\nResidence: Stable.\nDV Classes: Attending consistently.\nParenting Course: Not initiated.\nSubstance Use: Denied alcohol and drugs.\nLaw Enforcement Contact: None reported.\n\nPlan: Enroll in parenting course prior to next visit."
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "participants": [
+    {
+      "id": "percy_garcia",
+      "name": "Percy Garcia",
+      "age": 31,
+      "case_type": "Domestic Battery - Plea Agreement",
+      "risk_level": "Medium",
+      "conditions": [
+        "DV Classes (required)",
+        "Parenting Course (required)",
+        "Employment maintenance",
+        "Substance restrictions"
+      ],
+      "status_summary": "Compliant with DV classes, parenting course pending",
+      "prior_visits": [
+        {
+          "visit_number": 1,
+          "visit_type": "Office",
+          "date_relative": "~6 months ago",
+          "summary": "Initial intake visit following plea agreement for domestic battery. Participant cooperative and engaged. Reviewed probation conditions including DV classes, employment maintenance, substance restrictions, and parenting course.\n\nEmployment: Full-time construction, stable.\nResidence: Stable.\nDV Classes: Not yet started; enrollment discussed.\nParenting Course: Not initiated.\nSubstance Use: Denied drugs; occasional alcohol use prior to sentencing.\nLaw Enforcement Contact: None reported.\n\nPlan: Enroll in DV classes, maintain employment, next visit in 30 days."
+        },
+        {
+          "visit_number": 2,
+          "visit_type": "Office",
+          "date_relative": "~5 months ago",
+          "summary": "Participant reports continued employment and adjustment to probation. DV classes initiated and attended regularly.\n\nEmployment: Stable.\nResidence: Stable.\nDV Classes: Enrolled and attending.\nParenting Course: Not enrolled.\nSubstance Use: Admitted to minor alcohol use on one occasion.\nLaw Enforcement Contact: None reported.\n\nPlan: Continue DV classes, enroll in parenting course, abstain from alcohol."
+        },
+        {
+          "visit_number": 3,
+          "visit_type": "Field (Worksite)",
+          "date_relative": "~4 months ago",
+          "summary": "Participant contacted at construction jobsite. Appeared appropriately engaged in work duties.\n\nEmployment: Verified on site.\nResidence: No changes reported.\nDV Classes: Attending regularly.\nParenting Course: Still not initiated.\nSubstance Use: Admitted to alcohol use once since prior visit.\nLaw Enforcement Contact: None reported.\n\nPlan: Maintain employment, continue DV classes, enroll in parenting course."
+        },
+        {
+          "visit_number": 4,
+          "visit_type": "Office",
+          "date_relative": "~3 months ago",
+          "summary": "Participant reports stability and ongoing compliance aside from pending parenting course.\n\nEmployment: Stable.\nResidence: Stable.\nDV Classes: Ongoing with positive engagement.\nParenting Course: Not started.\nSubstance Use: Denied since last visit.\nLaw Enforcement Contact: None reported.\n\nPlan: Identify and enroll in parenting course, continue compliance."
+        },
+        {
+          "visit_number": 5,
+          "visit_type": "Office",
+          "date_relative": "~1 month ago",
+          "summary": "Participant remains largely compliant. Parenting course enrollment still outstanding.\n\nEmployment: Stable.\nResidence: Stable.\nDV Classes: Attending consistently.\nParenting Course: Not initiated.\nSubstance Use: Denied alcohol and drugs.\nLaw Enforcement Contact: None reported.\n\nPlan: Enroll in parenting course prior to next visit."
+        }
+      ]
+    },
+    {
+      "id": "maria_santos",
+      "name": "Maria Santos",
+      "age": 27,
+      "case_type": "Drug Possession - Deferred Adjudication",
+      "risk_level": "Medium-High",
+      "conditions": [
+        "Substance Abuse Treatment (required)",
+        "Random Drug Testing",
+        "Employment or Education",
+        "No contact with co-defendants"
+      ],
+      "status_summary": "In treatment, recently employed, making progress",
+      "prior_visits": [
+        {
+          "visit_number": 1,
+          "visit_type": "Office",
+          "date_relative": "~6 months ago",
+          "summary": "Initial intake visit following deferred adjudication for possession of controlled substance. Participant appeared anxious but cooperative. Reviewed conditions including substance abuse treatment, random testing, and employment requirements.\n\nEmployment: Unemployed at intake.\nResidence: Living with mother, stable.\nSubstance Treatment: Intake appointment scheduled.\nDrug Testing: Baseline test administered.\nLaw Enforcement Contact: None since arrest.\nCo-defendant Contact: Denied any contact.\n\nPlan: Begin treatment program, seek employment, report for random testing."
+        },
+        {
+          "visit_number": 2,
+          "visit_type": "Office",
+          "date_relative": "~5 months ago",
+          "summary": "Participant reports enrollment in outpatient treatment program. Attending three times weekly. Mood improved from initial visit.\n\nEmployment: Actively seeking, submitted applications.\nResidence: Stable with mother.\nSubstance Treatment: Enrolled and attending regularly.\nDrug Testing: One test completed, negative result.\nLaw Enforcement Contact: None reported.\nCo-defendant Contact: Denied.\n\nPlan: Continue treatment, intensify job search, maintain testing compliance."
+        },
+        {
+          "visit_number": 3,
+          "visit_type": "Office",
+          "date_relative": "~4 months ago",
+          "summary": "Participant reports ongoing treatment and recent part-time employment at retail store.\n\nEmployment: Part-time retail, 20 hours/week.\nResidence: Stable.\nSubstance Treatment: Progressing well per counselor report.\nDrug Testing: Two additional tests, both negative.\nLaw Enforcement Contact: None reported.\nCo-defendant Contact: Admitted receiving text from co-defendant but did not respond and blocked number.\n\nPlan: Continue treatment, maintain employment, no contact with co-defendants reminder issued."
+        },
+        {
+          "visit_number": 4,
+          "visit_type": "Field (Residence)",
+          "date_relative": "~2 months ago",
+          "summary": "Home visit conducted. Residence clean and appropriate. Mother present and supportive. No contraband observed.\n\nEmployment: Increased to 30 hours/week, positive supervisor feedback.\nResidence: Verified stable and appropriate.\nSubstance Treatment: Transitioning to weekly sessions as step-down.\nDrug Testing: All tests negative to date.\nLaw Enforcement Contact: None reported.\nCo-defendant Contact: None reported.\n\nPlan: Continue current trajectory, discuss treatment completion timeline."
+        },
+        {
+          "visit_number": 5,
+          "visit_type": "Office",
+          "date_relative": "~3 weeks ago",
+          "summary": "Participant presents well. Treatment counselor recommends continued weekly sessions for two more months before discharge.\n\nEmployment: Stable at 30+ hours, considering full-time position.\nResidence: Stable.\nSubstance Treatment: On track for completion in approximately 8 weeks.\nDrug Testing: Continued negative results.\nLaw Enforcement Contact: None reported.\nCo-defendant Contact: None reported.\n\nPlan: Complete treatment program, pursue full-time employment opportunity."
+        }
+      ]
+    },
+    {
+      "id": "james_mitchell",
+      "name": "James Mitchell",
+      "age": 45,
+      "case_type": "DUI - Third Offense",
+      "risk_level": "High",
+      "conditions": [
+        "Ignition Interlock Device",
+        "Alcohol Treatment Program",
+        "AA/NA Meetings (3x weekly)",
+        "No alcohol possession or consumption",
+        "Employment maintenance"
+      ],
+      "status_summary": "Struggling with meeting attendance, employment issues",
+      "prior_visits": [
+        {
+          "visit_number": 1,
+          "visit_type": "Office",
+          "date_relative": "~6 months ago",
+          "summary": "Initial intake following third DUI conviction. Participant acknowledged alcohol problem and expressed willingness to comply. History of two prior DUI convictions (2018, 2021). Reviewed strict conditions including interlock device, treatment, and meeting requirements.\n\nEmployment: Warehouse worker, employer aware of conviction.\nResidence: Renting apartment alone.\nIgnition Interlock: Installed and verified.\nAlcohol Treatment: Enrolled in intensive outpatient.\nAA Meetings: Attended two meetings prior to visit.\nLaw Enforcement Contact: None since conviction.\n\nPlan: Maintain employment, attend all treatment sessions and meetings, zero alcohol tolerance."
+        },
+        {
+          "visit_number": 2,
+          "visit_type": "Office",
+          "date_relative": "~5 months ago",
+          "summary": "Participant reports difficulty adjusting to meeting schedule with work hours. Missed several AA meetings in past month.\n\nEmployment: Stable but shift changes causing scheduling conflicts.\nResidence: Stable.\nIgnition Interlock: No violations reported.\nAlcohol Treatment: Attending as required.\nAA Meetings: Attended 8 of 12 required meetings. Discussed alternative meeting times.\nLaw Enforcement Contact: None reported.\n\nPlan: Provide list of evening/weekend AA meetings, must improve attendance."
+        },
+        {
+          "visit_number": 3,
+          "visit_type": "Field (Residence)",
+          "date_relative": "~4 months ago",
+          "summary": "Unannounced home visit. Apartment checked for alcohol - none found. Participant was home and cooperative.\n\nEmployment: Reports reduced hours at warehouse.\nResidence: Apartment appropriate, no alcohol or contraband observed.\nIgnition Interlock: No violations.\nAlcohol Treatment: Continuing attendance.\nAA Meetings: Improved to 10 of 12 required meetings.\nLaw Enforcement Contact: None reported.\n\nPlan: Monitor employment situation, maintain meeting attendance improvement."
+        },
+        {
+          "visit_number": 4,
+          "visit_type": "Office",
+          "date_relative": "~2 months ago",
+          "summary": "Participant reports job loss due to warehouse downsizing. Expresses stress and frustration. Discussed importance of maintaining sobriety during difficult times.\n\nEmployment: Unemployed as of two weeks ago. Actively seeking work.\nResidence: Concerned about rent, has savings for one month.\nIgnition Interlock: No violations.\nAlcohol Treatment: Completed intensive outpatient, transitioned to aftercare.\nAA Meetings: Attendance dropped to 7 of 12 required. Participant cites transportation difficulties without steady income.\nLaw Enforcement Contact: None reported.\n\nPlan: Provide employment resources, discuss meeting transportation options, close monitoring of stability."
+        },
+        {
+          "visit_number": 5,
+          "visit_type": "Office",
+          "date_relative": "~2 weeks ago",
+          "summary": "Participant secured new employment at manufacturing plant. Starting wage lower than previous job but full-time hours. Mood improved.\n\nEmployment: New job started one week ago.\nResidence: Caught up on rent with help from family.\nIgnition Interlock: No violations.\nAlcohol Treatment: Attending aftercare weekly.\nAA Meetings: Back to 10 of 12 required meetings. Found meetings near new workplace.\nLaw Enforcement Contact: None reported.\n\nPlan: Stabilize in new employment, maintain meeting attendance, continue aftercare."
+        }
+      ]
+    },
+    {
+      "id": "derek_thompson",
+      "name": "Derek Thompson",
+      "age": 24,
+      "case_type": "Theft - Felony Shoplifting",
+      "risk_level": "Medium",
+      "conditions": [
+        "Restitution payments",
+        "Community service (100 hours)",
+        "No contact with victim business",
+        "Maintain employment",
+        "Mental health counseling"
+      ],
+      "status_summary": "Restitution on track, community service partially completed",
+      "prior_visits": [
+        {
+          "visit_number": 1,
+          "visit_type": "Office",
+          "date_relative": "~6 months ago",
+          "summary": "Initial intake following conviction for felony retail theft ($2,400 in merchandise from electronics store). Participant remorseful and cooperative. Discussed restitution schedule and community service requirements.\n\nEmployment: Fast food worker, part-time.\nResidence: Living with girlfriend.\nRestitution: Payment plan established - $100/month.\nCommunity Service: 0 of 100 hours completed. Assigned to local food bank.\nMental Health: Referral made to community counseling center.\nLaw Enforcement Contact: None since arrest.\n\nPlan: Begin community service, first restitution payment due in 30 days, schedule counseling intake."
+        },
+        {
+          "visit_number": 2,
+          "visit_type": "Office",
+          "date_relative": "~5 months ago",
+          "summary": "Participant reports difficulty balancing work schedule with community service requirements. First restitution payment made on time.\n\nEmployment: Still part-time, seeking additional hours.\nResidence: Stable with girlfriend.\nRestitution: First payment received. On track.\nCommunity Service: 12 of 100 hours completed.\nMental Health: Attended initial counseling session. Reports finding it helpful.\nLaw Enforcement Contact: None reported.\n\nPlan: Increase community service hours, continue restitution payments, maintain counseling."
+        },
+        {
+          "visit_number": 3,
+          "visit_type": "Field (Residence)",
+          "date_relative": "~4 months ago",
+          "summary": "Home visit at participant's residence. Girlfriend present and supportive. Living conditions appropriate. No concerns observed.\n\nEmployment: Promoted to full-time at restaurant.\nResidence: Verified stable, appropriate living conditions.\nRestitution: Second payment received. Total paid: $200.\nCommunity Service: 28 of 100 hours completed.\nMental Health: Attending bi-weekly sessions. Counselor reports good engagement.\nLaw Enforcement Contact: None reported.\n\nPlan: Continue current progress, accelerate community service hours."
+        },
+        {
+          "visit_number": 4,
+          "visit_type": "Office",
+          "date_relative": "~2 months ago",
+          "summary": "Participant reports steady progress. Increased income from full-time employment allowing for potential larger restitution payments.\n\nEmployment: Stable full-time. Considering assistant manager position.\nResidence: Stable. Planning to move to own apartment soon.\nRestitution: Payments 3 and 4 received. Total paid: $400.\nCommunity Service: 52 of 100 hours completed.\nMental Health: Continuing bi-weekly sessions.\nLaw Enforcement Contact: None reported.\n\nPlan: Discuss increasing restitution payments, complete remaining community service hours."
+        },
+        {
+          "visit_number": 5,
+          "visit_type": "Office",
+          "date_relative": "~3 weeks ago",
+          "summary": "Participant continues positive trajectory. Expressed interest in completing probation early if possible.\n\nEmployment: Promoted to shift lead. Income increased.\nResidence: Moved to own studio apartment. Verified new address.\nRestitution: Increased payment to $150/month. Total paid: $650.\nCommunity Service: 68 of 100 hours completed.\nMental Health: Stepping down to monthly sessions.\nLaw Enforcement Contact: None reported.\n\nPlan: Complete community service in next 6 weeks, continue restitution payments, discuss early termination timeline."
+        }
+      ]
+    },
+    {
+      "id": "angela_rivera",
+      "name": "Angela Rivera",
+      "age": 38,
+      "case_type": "Fraud - Identity Theft",
+      "risk_level": "Medium",
+      "conditions": [
+        "Restitution ($8,500)",
+        "Financial counseling",
+        "No access to others' financial information",
+        "Employment verification",
+        "No new credit accounts"
+      ],
+      "status_summary": "Compliant, restitution ongoing, employment stable",
+      "prior_visits": [
+        {
+          "visit_number": 1,
+          "visit_type": "Office",
+          "date_relative": "~6 months ago",
+          "summary": "Initial intake following conviction for identity theft involving former employer. Participant expressed shame and willingness to make amends. Total restitution ordered: $8,500.\n\nEmployment: Unemployed since termination from position where offense occurred.\nResidence: Living with sister temporarily.\nRestitution: Payment plan established - $175/month.\nFinancial Counseling: Referral to nonprofit credit counseling agency.\nLaw Enforcement Contact: None since arrest.\n\nPlan: Secure employment, begin financial counseling, first restitution payment in 30 days."
+        },
+        {
+          "visit_number": 2,
+          "visit_type": "Office",
+          "date_relative": "~5 months ago",
+          "summary": "Participant reports difficulty finding employment due to conviction showing on background checks. Completed intake with financial counseling agency.\n\nEmployment: Interviewed at three positions. No offers yet.\nResidence: Continuing with sister. Relationship strained.\nRestitution: First payment made using savings.\nFinancial Counseling: Enrolled in 8-week program.\nLaw Enforcement Contact: None reported.\n\nPlan: Continue job search, consider positions with less stringent background requirements, complete financial counseling."
+        },
+        {
+          "visit_number": 3,
+          "visit_type": "Office",
+          "date_relative": "~4 months ago",
+          "summary": "Participant secured part-time position at warehouse that does not require handling financial information.\n\nEmployment: Part-time warehouse worker, 25 hours/week.\nResidence: Found room rental. Moving out of sister's home.\nRestitution: Second payment made. Total paid: $350.\nFinancial Counseling: Completed 4 of 8 sessions. Learning budgeting skills.\nLaw Enforcement Contact: None reported.\n\nPlan: Increase work hours if possible, complete financial counseling, maintain restitution schedule."
+        },
+        {
+          "visit_number": 4,
+          "visit_type": "Field (Workplace)",
+          "date_relative": "~2 months ago",
+          "summary": "Worksite verification conducted. Supervisor confirms participant is good worker and has been offered additional hours.\n\nEmployment: Increased to full-time. Employer verified and satisfied.\nResidence: Stable in room rental.\nRestitution: Payments 3 and 4 made. Total paid: $700.\nFinancial Counseling: Completed 8-week program. Certificate obtained.\nLaw Enforcement Contact: None reported.\n\nPlan: Maintain employment, continue restitution, consider increasing payment amount."
+        },
+        {
+          "visit_number": 5,
+          "visit_type": "Office",
+          "date_relative": "~2 weeks ago",
+          "summary": "Participant presents with improved confidence. Financial counseling has helped her manage budget effectively.\n\nEmployment: Stable full-time. Supervisor pleased with performance.\nResidence: Stable. Saved enough for deposit on small apartment.\nRestitution: Increased to $200/month. Total paid: $1,100.\nFinancial Counseling: Completed. Using learned skills.\nLaw Enforcement Contact: None reported.\n\nPlan: Continue restitution payments, maintain employment stability, follow up on new apartment plans."
+        }
+      ]
+    },
+    {
+      "id": "marcus_washington",
+      "name": "Marcus Washington",
+      "age": 29,
+      "case_type": "Assault - Bar Fight",
+      "risk_level": "Medium-High",
+      "conditions": [
+        "Anger Management Program (26 weeks)",
+        "No contact with victim",
+        "No bars or establishments serving alcohol",
+        "Substance evaluation",
+        "Employment maintenance"
+      ],
+      "status_summary": "Anger management in progress, employment stable",
+      "prior_visits": [
+        {
+          "visit_number": 1,
+          "visit_type": "Office",
+          "date_relative": "~6 months ago",
+          "summary": "Initial intake following assault conviction from bar altercation. Victim sustained minor injuries. Participant minimized involvement initially but acknowledged poor judgment. Strong work history noted.\n\nEmployment: Auto mechanic, 5 years same employer.\nResidence: Apartment alone, stable.\nAnger Management: Not yet enrolled. Provided list of approved programs.\nSubstance Evaluation: Scheduled for next week.\nVictim Contact: Protective order in place. Participant aware.\nLaw Enforcement Contact: None since arrest.\n\nPlan: Complete substance evaluation, enroll in anger management, maintain employment."
+        },
+        {
+          "visit_number": 2,
+          "visit_type": "Office",
+          "date_relative": "~5 months ago",
+          "summary": "Participant completed substance evaluation. Recommendation: monitoring but no treatment needed. Enrolled in anger management program.\n\nEmployment: Stable at auto shop.\nResidence: Stable.\nAnger Management: Attended 3 of 26 sessions. Reports finding it useful.\nSubstance Use: Evaluation complete. Low risk. Random testing assigned.\nVictim Contact: None reported. Understanding boundaries.\nLaw Enforcement Contact: None reported.\n\nPlan: Continue anger management, comply with random testing, maintain employment."
+        },
+        {
+          "visit_number": 3,
+          "visit_type": "Field (Workplace)",
+          "date_relative": "~4 months ago",
+          "summary": "Worksite visit at auto shop. Supervisor provides positive feedback. Notes participant seems calmer recently.\n\nEmployment: Verified stable. Good reputation with customers.\nResidence: Stable.\nAnger Management: Attended 8 of 26 sessions. Applying techniques at work.\nSubstance Testing: One test completed, negative.\nVictim Contact: None reported.\nLaw Enforcement Contact: None reported.\n\nPlan: Continue anger management, maintain positive work trajectory."
+        },
+        {
+          "visit_number": 4,
+          "visit_type": "Office",
+          "date_relative": "~2 months ago",
+          "summary": "Participant reports stress from family issues affecting mood. Discussed using anger management techniques. Participant receptive to feedback.\n\nEmployment: Stable.\nResidence: Stable.\nAnger Management: Attended 16 of 26 sessions. Over halfway complete.\nSubstance Testing: Second test, negative.\nVictim Contact: None reported.\nLaw Enforcement Contact: None reported.\n\nPlan: Continue anger management, address family stress in sessions, maintain stability."
+        },
+        {
+          "visit_number": 5,
+          "visit_type": "Office",
+          "date_relative": "~3 weeks ago",
+          "summary": "Participant reports family situation improved. Anger management counselor notes significant progress and improved self-awareness.\n\nEmployment: Stable. Recently received raise.\nResidence: Stable.\nAnger Management: Attended 22 of 26 sessions. Four sessions remaining.\nSubstance Testing: Third test, negative.\nVictim Contact: None reported.\nLaw Enforcement Contact: None reported.\n\nPlan: Complete final anger management sessions, maintain compliance, discuss case closure timeline."
+        }
+      ]
+    },
+    {
+      "id": "lisa_chen",
+      "name": "Lisa Chen",
+      "age": 34,
+      "case_type": "Drug Distribution - Marijuana",
+      "risk_level": "High",
+      "conditions": [
+        "Intensive Supervision",
+        "Random Drug Testing",
+        "No contact with known drug users",
+        "GPS Monitoring (first 6 months)",
+        "Employment or education",
+        "Forfeit all drug proceeds"
+      ],
+      "status_summary": "Compliant with GPS, seeking employment, some concerns",
+      "prior_visits": [
+        {
+          "visit_number": 1,
+          "visit_type": "Office",
+          "date_relative": "~6 months ago",
+          "summary": "Initial intake following conviction for distribution of marijuana. Participant was operating small-scale sales from residence. Forfeiture of $12,000 in drug proceeds completed. GPS monitor installed.\n\nEmployment: Unemployed. Previous job was unrelated cover employment.\nResidence: Staying with parents after losing apartment.\nGPS Monitoring: Installed and activated. Curfew 9pm-6am.\nDrug Testing: Baseline test administered - positive for THC only.\nAssociates: Provided list of known associates to avoid.\nLaw Enforcement Contact: None since arrest.\n\nPlan: Seek legitimate employment, comply with GPS and curfew, weekly check-ins initially."
+        },
+        {
+          "visit_number": 2,
+          "visit_type": "Office",
+          "date_relative": "~5 months ago",
+          "summary": "Participant reports difficulty with job search due to felony conviction. GPS shows compliance with curfew. Discussed vocational training options.\n\nEmployment: Actively searching. Applied to 8 positions.\nResidence: Stable with parents.\nGPS Monitoring: Compliant. No curfew violations.\nDrug Testing: Second test - THC levels decreasing.\nAssociates: Reports no contact with former associates.\nLaw Enforcement Contact: None reported.\n\nPlan: Explore vocational training, continue job search, maintain GPS compliance."
+        },
+        {
+          "visit_number": 3,
+          "visit_type": "Field (Residence)",
+          "date_relative": "~4 months ago",
+          "summary": "Home visit at parents' residence. Parents supportive but concerned. Room checked - no contraband found. Participant cooperative.\n\nEmployment: Enrolled in medical billing certificate program.\nResidence: Verified stable. Parents engaged in supervision.\nGPS Monitoring: Continued compliance.\nDrug Testing: Third test - negative for all substances.\nAssociates: Former associate spotted near parent's home. Participant reported it immediately. No contact made.\nLaw Enforcement Contact: None reported.\n\nPlan: Complete certificate program, continue compliance, positive response to associate sighting."
+        },
+        {
+          "visit_number": 4,
+          "visit_type": "Office",
+          "date_relative": "~2 months ago",
+          "summary": "Participant completed medical billing certificate. Actively interviewing for entry-level positions. GPS monitoring ended as scheduled.\n\nEmployment: Certificate completed. Interviewed at two healthcare facilities.\nResidence: Stable with parents. Planning to move out when employed.\nGPS Monitoring: Completed 6-month period. Removed.\nDrug Testing: Continued negative results.\nAssociates: No contact reported.\nLaw Enforcement Contact: None reported.\n\nPlan: Secure employment in medical billing field, transition to standard supervision schedule."
+        },
+        {
+          "visit_number": 5,
+          "visit_type": "Office",
+          "date_relative": "~2 weeks ago",
+          "summary": "Participant secured part-time position at medical clinic doing billing and data entry. Excited about legitimate career path.\n\nEmployment: Part-time medical billing clerk. 20 hours/week to start.\nResidence: Stable with parents. Saving for own apartment.\nDrug Testing: Continued negative results. Reduced to monthly testing.\nAssociates: No contact with former associates.\nLaw Enforcement Contact: None reported.\n\nPlan: Increase work hours, continue monthly testing, maintain separation from former lifestyle."
+        }
+      ]
+    },
+    {
+      "id": "robert_johnson",
+      "name": "Robert Johnson",
+      "age": 52,
+      "case_type": "Embezzlement - Employer Funds",
+      "risk_level": "Low",
+      "conditions": [
+        "Restitution ($45,000)",
+        "No positions handling money",
+        "Financial disclosure reporting",
+        "Community service (200 hours)",
+        "Maintain employment"
+      ],
+      "status_summary": "Full compliance, restitution payments consistent",
+      "prior_visits": [
+        {
+          "visit_number": 1,
+          "visit_type": "Office",
+          "date_relative": "~6 months ago",
+          "summary": "Initial intake following conviction for embezzling $45,000 from former employer over 3-year period. Long professional history otherwise clean. Participant expresses deep remorse and concern for family impact.\n\nEmployment: Terminated from position. Seeking new employment in non-financial role.\nResidence: Family home with wife and two teenage children.\nRestitution: $45,000 ordered. Payment plan: $500/month + 25% of any bonus income.\nFinancial Disclosure: Provided full disclosure of assets and accounts.\nCommunity Service: 0 of 200 hours completed. Assigned to literacy program.\nLaw Enforcement Contact: None since arrest.\n\nPlan: Secure employment, begin restitution payments, start community service."
+        },
+        {
+          "visit_number": 2,
+          "visit_type": "Office",
+          "date_relative": "~5 months ago",
+          "summary": "Participant secured position as operations coordinator at non-profit. Salary lower than previous role but appreciative of opportunity.\n\nEmployment: Operations coordinator at local non-profit. No financial handling duties.\nResidence: Stable family home.\nRestitution: First payment received. On track.\nFinancial Disclosure: Updated - no changes.\nCommunity Service: 18 of 200 hours completed at literacy program.\nLaw Enforcement Contact: None reported.\n\nPlan: Maintain employment, continue restitution and community service."
+        },
+        {
+          "visit_number": 3,
+          "visit_type": "Office",
+          "date_relative": "~4 months ago",
+          "summary": "Participant adjusting well to new role. Family situation stable. Wife has increased work hours to help financially.\n\nEmployment: Stable at non-profit. Positive feedback from supervisor.\nResidence: Stable.\nRestitution: Payments 2 and 3 received. Total paid: $1,500.\nFinancial Disclosure: Updated - no concerns.\nCommunity Service: 52 of 200 hours completed.\nLaw Enforcement Contact: None reported.\n\nPlan: Continue compliance, accelerate community service if possible."
+        },
+        {
+          "visit_number": 4,
+          "visit_type": "Field (Residence)",
+          "date_relative": "~2 months ago",
+          "summary": "Home visit conducted. Family home appropriate. Wife and participant both present. Teenagers aware of situation and supportive of father.\n\nEmployment: Stable. Received small raise.\nResidence: Verified stable, appropriate family environment.\nRestitution: Payments 4 and 5 received. Total paid: $2,500.\nFinancial Disclosure: Updated - modest savings beginning to rebuild.\nCommunity Service: 98 of 200 hours completed.\nLaw Enforcement Contact: None reported.\n\nPlan: Continue steady progress, community service nearly halfway complete."
+        },
+        {
+          "visit_number": 5,
+          "visit_type": "Office",
+          "date_relative": "~3 weeks ago",
+          "summary": "Participant presents well. Non-profit promoted him to senior coordinator. Community service progressing well.\n\nEmployment: Promoted to senior operations coordinator. No financial duties.\nResidence: Stable.\nRestitution: Payment 6 received. Total paid: $3,000.\nFinancial Disclosure: Updated - stable financial picture.\nCommunity Service: 124 of 200 hours completed.\nLaw Enforcement Contact: None reported.\n\nPlan: Complete community service, continue restitution payments, discuss reduced reporting schedule."
+        }
+      ]
+    },
+    {
+      "id": "tanya_williams",
+      "name": "Tanya Williams",
+      "age": 22,
+      "case_type": "Reckless Endangerment - Street Racing",
+      "risk_level": "Medium",
+      "conditions": [
+        "License suspension (12 months)",
+        "Defensive driving course",
+        "Community service (80 hours)",
+        "No vehicle ownership",
+        "Mental health evaluation"
+      ],
+      "status_summary": "Compliant with restrictions, completing requirements",
+      "prior_visits": [
+        {
+          "visit_number": 1,
+          "visit_type": "Office",
+          "date_relative": "~6 months ago",
+          "summary": "Initial intake following conviction for reckless endangerment from street racing incident. No injuries but significant property damage to parked vehicles. Participant admitted to racing culture involvement.\n\nEmployment: Works at coffee shop. Transportation via bus now.\nResidence: Lives with roommates in apartment.\nLicense Status: Surrendered, suspension began.\nVehicle: Sold racing vehicle. Verified no vehicle ownership.\nDefensive Driving: Not yet enrolled.\nCommunity Service: 0 of 80 hours. Assigned to traffic safety program.\nMental Health: Evaluation scheduled.\nLaw Enforcement Contact: None since arrest.\n\nPlan: Complete mental health evaluation, enroll in defensive driving, begin community service."
+        },
+        {
+          "visit_number": 2,
+          "visit_type": "Office",
+          "date_relative": "~5 months ago",
+          "summary": "Participant completed mental health evaluation. No diagnosis but recommendation for impulse control work. Enrolled in online defensive driving course.\n\nEmployment: Stable at coffee shop. Manager flexible with bus schedule.\nResidence: Stable.\nLicense Status: Suspended - compliant.\nVehicle: Confirmed no vehicle ownership.\nDefensive Driving: Enrolled online. 2 of 8 modules completed.\nCommunity Service: 8 of 80 hours completed.\nMental Health: Evaluation complete. No treatment required.\nLaw Enforcement Contact: None reported.\n\nPlan: Complete defensive driving, continue community service, maintain employment."
+        },
+        {
+          "visit_number": 3,
+          "visit_type": "Office",
+          "date_relative": "~4 months ago",
+          "summary": "Participant reports distancing from former racing associates. Defensive driving course progressing.\n\nEmployment: Promoted to shift supervisor at coffee shop.\nResidence: Stable.\nLicense Status: Suspended - compliant.\nVehicle: No vehicle ownership verified.\nDefensive Driving: 6 of 8 modules completed.\nCommunity Service: 28 of 80 hours completed.\nAssociates: Reports no contact with racing group.\nLaw Enforcement Contact: None reported.\n\nPlan: Complete defensive driving, continue community service, positive lifestyle changes noted."
+        },
+        {
+          "visit_number": 4,
+          "visit_type": "Field (Residence)",
+          "date_relative": "~2 months ago",
+          "summary": "Home visit at apartment. Roommates present. No racing paraphernalia observed. Living environment appropriate.\n\nEmployment: Stable as shift supervisor.\nResidence: Verified appropriate. No vehicles registered to address.\nLicense Status: Suspended - compliant. 6 months remaining.\nDefensive Driving: Completed all 8 modules. Certificate obtained.\nCommunity Service: 48 of 80 hours completed.\nLaw Enforcement Contact: None reported.\n\nPlan: Complete community service, prepare for license restoration process."
+        },
+        {
+          "visit_number": 5,
+          "visit_type": "Office",
+          "date_relative": "~2 weeks ago",
+          "summary": "Participant presents maturely. Expresses gratitude for wake-up call. Planning to use public transit even after license restored.\n\nEmployment: Stable. Considering management training program.\nResidence: Stable.\nLicense Status: Suspended - 4 months remaining.\nDefensive Driving: Completed.\nCommunity Service: 64 of 80 hours completed. 16 remaining.\nAssociates: Maintains distance from former racing group.\nLaw Enforcement Contact: None reported.\n\nPlan: Complete final community service hours, discuss license restoration requirements, maintain positive trajectory."
+        }
+      ]
+    },
+    {
+      "id": "kevin_omalley",
+      "name": "Kevin O'Malley",
+      "age": 41,
+      "case_type": "Stalking - Ex-Partner",
+      "risk_level": "High",
+      "conditions": [
+        "No contact with victim",
+        "GPS Monitoring",
+        "Mental health treatment",
+        "No social media contact",
+        "Employment maintenance",
+        "No weapons possession"
+      ],
+      "status_summary": "Compliant with restrictions, engaged in treatment",
+      "prior_visits": [
+        {
+          "visit_number": 1,
+          "visit_type": "Office",
+          "date_relative": "~6 months ago",
+          "summary": "Initial intake following stalking conviction involving ex-girlfriend. Pattern of unwanted contact over 8 months including showing up at workplace and excessive messaging. Protective order in place.\n\nEmployment: IT support technician at large company.\nResidence: Renting condo alone.\nGPS Monitoring: Installed with 500-foot exclusion zone around victim's home and workplace.\nVictim Contact: Protective order reviewed. Participant acknowledges boundaries.\nMental Health: Referred to specialized treatment program.\nSocial Media: Accounts reviewed. Blocked victim on all platforms.\nLaw Enforcement Contact: None since arrest.\n\nPlan: Begin mental health treatment immediately, strict compliance with GPS and no-contact order."
+        },
+        {
+          "visit_number": 2,
+          "visit_type": "Office",
+          "date_relative": "~5 months ago",
+          "summary": "Participant engaged in weekly therapy. GPS shows one alert when participant's commute passed near exclusion zone - verified as traffic detour.\n\nEmployment: Stable at IT company.\nResidence: Stable.\nGPS Monitoring: One proximity alert investigated - commute related, no violation.\nVictim Contact: None attempted.\nMental Health: Weekly individual therapy. Working on attachment issues.\nSocial Media: No violations. Participant deleted several platforms.\nLaw Enforcement Contact: None reported.\n\nPlan: Continue intensive therapy, maintain GPS compliance, monitor commute routes."
+        },
+        {
+          "visit_number": 3,
+          "visit_type": "Office",
+          "date_relative": "~4 months ago",
+          "summary": "Participant reports therapy helping him understand behavior patterns. Therapist confirms engagement and progress.\n\nEmployment: Stable.\nResidence: Stable.\nGPS Monitoring: No alerts this period. Alternate commute route established.\nVictim Contact: None reported.\nMental Health: Continuing weekly sessions. Added group therapy for relationship patterns.\nSocial Media: Compliant. Limited social media use.\nLaw Enforcement Contact: None reported.\n\nPlan: Continue therapy, maintain compliance, positive therapeutic progress."
+        },
+        {
+          "visit_number": 4,
+          "visit_type": "Field (Workplace)",
+          "date_relative": "~2 months ago",
+          "summary": "Worksite verification at IT company. Supervisor unaware of case details but confirms participant is reliable employee. No concerning behavior observed.\n\nEmployment: Verified stable. Good performance reviews.\nResidence: Stable.\nGPS Monitoring: No alerts.\nVictim Contact: None reported.\nMental Health: Continuing both individual and group therapy.\nSocial Media: Compliant.\nLaw Enforcement Contact: None reported.\n\nPlan: Maintain current trajectory, discuss GPS monitoring reduction timeline."
+        },
+        {
+          "visit_number": 5,
+          "visit_type": "Office",
+          "date_relative": "~2 weeks ago",
+          "summary": "Participant demonstrates insight into past behavior. Therapist report indicates genuine cognitive changes. Beginning to date appropriately through healthy channels.\n\nEmployment: Stable.\nResidence: Stable.\nGPS Monitoring: No alerts in 3+ months.\nVictim Contact: None. Participant expresses understanding of harm caused.\nMental Health: Transitioning to bi-weekly therapy. Maintaining group sessions.\nSocial Media: Compliant. Healthy boundaries on new dating profile.\nLaw Enforcement Contact: None reported.\n\nPlan: Continue therapy transition, discuss GPS removal at 9-month mark if compliance continues."
+        }
+      ]
+    }
+  ]
+}
